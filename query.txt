@@ -1,0 +1,1 @@
+index=endpoint EventCode=1 Image="*powershell.exe" | table _time ParentImage,Image,CommandLine
